@@ -1,4 +1,4 @@
-![Colored](https://github.com/AWikia/SkinEvelution/assets/30199227/4ac212a1-e803-411b-b1c4-d16cd9f09d44)
+![Noto Color Wordmark](https://github.com/user-attachments/assets/40354ebc-9d6c-42b8-b8a1-e03ffb650ff3)
 
 _QQC is back on MediaWiki with the hybrid Mustache/JavaScript powered theme, Evelution, from the creators of CPE Blocks and Qora Qore_
 
